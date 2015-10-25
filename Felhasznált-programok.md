@@ -1,4 +1,4 @@
-# Felhasznált libraryk.
+# Felhasznált eszközök.
 ### Bootstrap
 Napjaink legnépszerűbb front-end keretrendszere
 
